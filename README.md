@@ -12,6 +12,10 @@ Running on real hardware: Raspberry Pi 3 + Google AIY Voice Kit V1, kmscon CJK c
 | --- | --- | --- |
 | ![Now playing with album art](docs/images/now-playing-album-art.jpg) | ![Music menu with weather, commute times and TomTom traffic map](docs/images/dashboard-traffic.jpg) | ![Music menu with 7-day weather forecast](docs/images/dashboard-weather.jpg) |
 
+| Internet radio |
+| --- |
+| ![Internet radio playing KAZN AM 1300 live](docs/images/internet-radio.jpg) |
+
 | Name | Use |
 | --- | --- |
 | **AIY Box Rebirth** | Project name |
