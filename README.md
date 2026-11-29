@@ -2,6 +2,16 @@
 
 AIY Box Rebirth turns the Google AIY Voice Kit V1 into a networked music and internet radio player with Bluetooth hands-free calling. It runs Yocto Scarthgap 5.0 LTS on a Raspberry Pi 3 Model B (ARM64) and uses the Voice HAT V1 for its speaker and microphone.
 
+## Screenshots
+
+Running on real hardware: Raspberry Pi 3 + Google AIY Voice Kit V1, kmscon CJK console on a Samsung SyncMaster.
+
+![Now playing with synced lyrics](docs/images/now-playing-lyrics.jpg)
+
+| Album art in the terminal | Weather & traffic dashboard | 7-day forecast |
+| --- | --- | --- |
+| ![Now playing with album art](docs/images/now-playing-album-art.jpg) | ![Music menu with weather, commute times and TomTom traffic map](docs/images/dashboard-traffic.jpg) | ![Music menu with 7-day weather forecast](docs/images/dashboard-weather.jpg) |
+
 | Name | Use |
 | --- | --- |
 | **AIY Box Rebirth** | Project name |
