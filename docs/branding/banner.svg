@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+<title id="title">AIY Box Rebirth — Give Good Hardware a Second Life</title>
+<desc id="desc">Midnight-blue and amber retro-futurist banner with a stylized voice-assistant box, luminous speaker and radio waves, featuring Raspberry Pi, Yocto Linux and music.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081828"/><stop offset=".52" stop-color="#173345"/><stop offset="1" stop-color="#081725"/></linearGradient>
+<linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe0a2"/><stop offset=".55" stop-color="#d1a46a"/><stop offset="1" stop-color="#b68051"/></linearGradient>
+<linearGradient id="aqua" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8f1e4"/><stop offset="1" stop-color="#55b9c6"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#d5a46b" stop-opacity=".25"/><stop offset="1" stop-color="#d5a46b" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="400" fill="url(#bg)"/>
+<circle cx="224" cy="201" r="235" fill="url(#halo)"/>
+<g fill="none" stroke="#76b9c8" stroke-width="1.5" opacity=".19">
+<path d="M0 70 H117 L153 104 H339 M0 333 H100 L150 287 H332 M1280 69 H1182 L1126 122 H1041 M1280 326 H1186 L1130 272 H1048"/>
+<circle cx="153" cy="104" r="5"/><circle cx="150" cy="287" r="5"/><circle cx="1126" cy="122" r="5"/><circle cx="1130" cy="272" r="5"/>
+</g>
+<g transform="translate(103 47)">
+<rect x="3" y="0" width="276" height="305" rx="57" fill="#1d3540" stroke="url(#amber)" stroke-width="5"/>
+<path d="M45 70 Q45 36 82 36 H200 Q238 36 238 72 V254 Q238 270 217 270 H63 Q45 270 45 249Z" fill="#102636" stroke="#87aeb2" stroke-width="3"/>
+<circle cx="142" cy="150" r="91" fill="#0b202f" stroke="url(#amber)" stroke-width="6"/>
+<circle cx="142" cy="150" r="67" fill="none" stroke="#65c9ce" stroke-width="2" stroke-dasharray="6 10"/>
+<circle cx="142" cy="150" r="26" fill="url(#amber)"/>
+<path d="M108 111 Q81 150 108 189 M176 111 Q203 150 176 189" fill="none" stroke="url(#aqua)" stroke-width="8" stroke-linecap="round"/>
+<path d="M88 89 Q40 151 88 212 M196 89 Q244 151 196 212" fill="none" stroke="#5eb3c3" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+<circle cx="142" cy="31" r="10" fill="#e2b87b"/>
+<path d="M142 19 V9" stroke="#e2b87b" stroke-width="3"/>
+<g stroke="#67bac1" fill="none" stroke-width="3" stroke-linecap="round">
+<path d="M64 246 H87 M98 246 H121 M132 246 H155 M166 246 H189 M200 246 H221"/>
+</g>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="447" y="117" font-size="59" font-weight="bold" fill="#f7e1ba">AIY Box Rebirth</text>
+<text x="451" y="160" font-size="26" font-weight="bold" fill="#dce6e6">Give Good Hardware a Second Life.</text>
+<path d="M451 187 H1155" stroke="#c79f67" stroke-width="2" opacity=".8"/>
+<text x="451" y="232" font-size="19" fill="#84d8d2">RASPBERRY PI 3  ·  YOCTO LINUX  ·  VOICE HAT</text>
+<text x="451" y="274" font-size="19" fill="#c9dadd">Music • Internet Radio • Bluetooth • CJK Console</text>
+<text x="451" y="327" font-size="16" fill="#d6b17b">AION Embedded Linux  /  Reclaimed Intelligence</text>
+</g>
+</svg>
