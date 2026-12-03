@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="AIY Box Rebirth — speaker and voice waves emblem">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081827"/><stop offset="1" stop-color="#174153"/></linearGradient><linearGradient id="gold"><stop stop-color="#f8e0aa"/><stop offset="1" stop-color="#b88759"/></linearGradient></defs>
+<rect width="512" height="512" rx="105" fill="url(#bg)"/>
+<rect x="16" y="16" width="480" height="480" rx="95" fill="none" stroke="#dab47b" stroke-width="8"/>
+<rect x="106" y="85" width="300" height="345" rx="67" fill="#1b3644" stroke="url(#gold)" stroke-width="8"/>
+<circle cx="256" cy="244" r="120" fill="#0b2638" stroke="#75c8cb" stroke-width="7"/>
+<circle cx="256" cy="244" r="38" fill="url(#gold)"/>
+<path d="M194 182 Q147 244 194 306 M318 182 Q365 244 318 306" fill="none" stroke="#7fe3d7" stroke-width="12" stroke-linecap="round"/>
+<path d="M164 147 Q93 244 164 341 M348 147 Q419 244 348 341" fill="none" stroke="#79bbcb" stroke-width="8" stroke-linecap="round"/>
+<circle cx="256" cy="120" r="12" fill="#eccb92"/>
+<path d="M190 382 H322" stroke="#73bec8" stroke-width="7" stroke-linecap="round"/>
+</svg>
