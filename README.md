@@ -1,4 +1,24 @@
-# AIY Box Rebirth
+<p align="center"><img src="docs/branding/banner.svg" alt="AIY Box Rebirth — Give Good Hardware a Second Life" width="100%"></p>
+
+<p align="center"><strong>Give Good Hardware a Second Life.</strong></p>
+
+<p align="center">
+  <img alt="Hardware Raspberry Pi 3" src="https://img.shields.io/badge/hardware-Raspberry_Pi_3-24556a">
+  <img alt="Voice HAT V1" src="https://img.shields.io/badge/audio-Voice_HAT_V1-c39364">
+  <img alt="Yocto Scarthgap" src="https://img.shields.io/badge/Yocto-Scarthgap_5.0-417f83">
+  <img alt="Terminal first" src="https://img.shields.io/badge/interface-terminal--first-365a69">
+</p>
+
+<p align="center">
+  <a href="#screenshots">Real Hardware</a> ·
+  <a href="#current-features">Features</a> ·
+  <a href="#hardware-and-first-boot">First Boot</a> ·
+  <a href="#bluetooth">Bluetooth</a> ·
+  <a href="#build-the-image">Yocto Build</a> ·
+  <a href="TODO.md">Roadmap</a>
+</p>
+
+---
 
 AIY Box Rebirth turns the Google AIY Voice Kit V1 into a networked music and internet radio player with Bluetooth hands-free calling. It runs Yocto Scarthgap 5.0 LTS on a Raspberry Pi 3 Model B (ARM64) and uses the Voice HAT V1 for its speaker and microphone.
 
